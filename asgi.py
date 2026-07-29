@@ -24,7 +24,10 @@ os.chdir(BACKEND_DIR)
 # Import the FastAPI app from backend/main.py
 # Render / uvicorn will find this as `asgi:app`
 # ---------------------------------------------------------------------------
-from backend.main import app  # noqa: E402, F401
+try:
+    from main import app  # noqa: E402, F401
+except ModuleNotFoundError:
+    from backend.main import app  # type: ignore # noqa: E402, F401
 
 print()
 print("=" * 50)
