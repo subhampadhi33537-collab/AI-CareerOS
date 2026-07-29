@@ -861,7 +861,7 @@ window.addEventListener("load",
 
 Example:
 
-fetch("http://127.0.0.1:8000/analytics").then(res=>res.json()).then(data=>{
+fetch("https://ai-careeros.onrender.com/analytics").then(res=>res.json()).then(data=>{
 
     // Update Charts
 

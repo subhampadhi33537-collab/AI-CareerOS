@@ -249,7 +249,7 @@ document.addEventListener("keydown",(e)=>{
 /*==================================================
             FUTURE FASTAPI LOGIN
 
-fetch("http://localhost:8000/api/login",{
+fetch("https://ai-careeros.onrender.com/api/login",{
 
     method:"POST",
 

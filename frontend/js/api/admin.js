@@ -749,7 +749,7 @@ window.addEventListener("load",()=>{
 /*==================================================
                 FUTURE API EXAMPLE
 
-fetch("http://localhost:8000/api/admin/dashboard").then(response=>response.json()).then(data=>{
+fetch("https://ai-careeros.onrender.com/api/admin/dashboard").then(response=>response.json()).then(data=>{
 
     console.log(data);
 

@@ -18,5 +18,7 @@ services:
         sync: false
       - key: CORS_ORIGINS
         sync: false
+      - key: FRONTEND_URL
+        value: "https://graceful-tarsier-4cc6c2.netlify.app"
       - key: PYTHON_VERSION
         value: "3.11.9"
