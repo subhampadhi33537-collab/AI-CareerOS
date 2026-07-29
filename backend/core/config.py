@@ -26,10 +26,10 @@ class Settings(BaseSettings):
     REFRESH_TOKEN_EXPIRE_DAYS: int = 7
 
     # CORS
-    CORS_ORIGINS: str = "http://localhost:5500,http://127.0.0.1:5500,http://localhost:3000,http://127.0.0.1:3000,https://graceful-tarsier-4cc6c2.netlify.app,https://ai-careeros.onrender.com"
+    CORS_ORIGINS: str = "http://localhost:5500,http://127.0.0.1:5500,http://localhost:3000,http://127.0.0.1:3000,https://ai-careeros.netlify.app,https://ai-careeros.onrender.com"
 
     # Frontend URL (Netlify deployed URL — added to CORS automatically)
-    FRONTEND_URL: str = "https://graceful-tarsier-4cc6c2.netlify.app"
+    FRONTEND_URL: str = "https://ai-careeros.netlify.app"
 
     # AI Engine (internal service)
     AI_ENGINE_URL: str = "http://localhost:8001"
