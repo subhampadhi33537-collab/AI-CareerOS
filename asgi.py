@@ -13,7 +13,7 @@ from pathlib import Path
 ROOT_DIR = Path(__file__).resolve().parent
 BACKEND_DIR = ROOT_DIR / "backend"
 
-# Add backend/ to sys.path so that `main`, `core`, `routers`, etc. resolve
+# Add backend/ to sys.path so sub-imports inside backend (core, routers, etc.) resolve
 if str(BACKEND_DIR) not in sys.path:
     sys.path.insert(0, str(BACKEND_DIR))
 
@@ -24,7 +24,7 @@ os.chdir(BACKEND_DIR)
 # Import the FastAPI app from backend/main.py
 # Render / uvicorn will find this as `asgi:app`
 # ---------------------------------------------------------------------------
-from main import app  # noqa: E402, F401
+from backend.main import app  # noqa: E402, F401
 
 print()
 print("=" * 50)
